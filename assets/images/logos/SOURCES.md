@@ -54,3 +54,5 @@
 - `unrealengine-logo.svg`: brand icon via Simple Icons, https://github.com/simple-icons/simple-icons/blob/develop/icons/unrealengine.svg
 - `pytorch-logo.svg`: brand icon via Simple Icons, https://github.com/simple-icons/simple-icons/blob/develop/icons/pytorch.svg
 - `githubactions-logo.svg`: brand icon via Simple Icons, https://github.com/simple-icons/simple-icons/blob/develop/icons/githubactions.svg
+- `goat-milk-cover.svg`: 本地自绘封面（暖白社论风），无第三方素材，用于文章《毒羊奶》
+- `goat-milk-pipeline-inline.svg`: 本地自绘正文插图（暖白社论风），无第三方素材，用于文章《毒羊奶》

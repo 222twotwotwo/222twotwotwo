@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-label="一单生意被拆成四段互不相邻的线索：电话推销、货到付款、代收货款、以及一个不可达的商家">
+  <rect width="960" height="400" fill="#F6F2E9"/>
+
+  <text x="96" y="44" font-family="PingFang SC, Microsoft YaHei, Segoe UI, sans-serif" font-size="13" font-weight="600" letter-spacing="2" fill="#7C7361">一单生意，被拆成四段互不相邻的线索</text>
+  <rect x="96" y="58" width="36" height="2" fill="#E0A93C"/>
+
+  <!-- 卡片 1 -->
+  <rect x="96" y="90" width="160" height="112" fill="#FFFDF8" stroke="#E6DFCE"/>
+  <text x="112" y="116" font-family="PingFang SC, Microsoft YaHei, Segoe UI, sans-serif" font-size="11" font-weight="600" letter-spacing="1" fill="#E0A93C">01</text>
+  <text x="112" y="152" font-family="Noto Serif SC, Source Han Serif SC, Songti SC, SimSun, serif" font-size="17" font-weight="700" fill="#241E14">电话推销</text>
+  <text x="112" y="178" font-family="PingFang SC, Microsoft YaHei, Segoe UI, sans-serif" font-size="11.5" fill="#7C7361">获客在话术里</text>
+  <text x="112" y="194" font-family="PingFang SC, Microsoft YaHei, Segoe UI, sans-serif" font-size="11.5" fill="#7C7361">不告知公司信息</text>
+
+  <!-- 卡片 2 -->
+  <rect x="288" y="90" width="160" height="112" fill="#FFFDF8" stroke="#E6DFCE"/>
+  <text x="304" y="116" font-family="PingFang SC, Microsoft YaHei, Segoe UI, sans-serif" font-size="11" font-weight="600" letter-spacing="1" fill="#E0A93C">02</text>
+  <text x="304" y="152" font-family="Noto Serif SC, Source Han Serif SC, Songti SC, SimSun, serif" font-size="17" font-weight="700" fill="#241E14">货到付款</text>
+  <text x="304" y="178" font-family="PingFang SC, Microsoft YaHei, Segoe UI, sans-serif" font-size="11.5" fill="#7C7361">交货在家门口</text>
+  <text x="304" y="194" font-family="PingFang SC, Microsoft YaHei, Segoe UI, sans-serif" font-size="11.5" fill="#7C7361">签字即成交</text>
+
+  <!-- 卡片 3（强调） -->
+  <rect x="480" y="90" width="160" height="112" fill="#241E14" stroke="#E0A93C"/>
+  <text x="496" y="116" font-family="PingFang SC, Microsoft YaHei, Segoe UI, sans-serif" font-size="11" font-weight="600" letter-spacing="1" fill="#E0A93C">03</text>
+  <text x="496" y="152" font-family="Noto Serif SC, Source Han Serif SC, Songti SC, SimSun, serif" font-size="17" font-weight="700" fill="#F6F2E9">代收货款</text>
+  <text x="496" y="178" font-family="PingFang SC, Microsoft YaHei, Segoe UI, sans-serif" font-size="11.5" fill="rgba(246,242,233,0.62)">物流通道兼做资金通道</text>
+  <text x="496" y="194" font-family="PingFang SC, Microsoft YaHei, Segoe UI, sans-serif" font-size="11.5" fill="rgba(246,242,233,0.62)">货值越高，计提越高</text>
+
+  <!-- 卡片 4（虚线，不可达） -->
+  <rect x="704" y="90" width="160" height="112" fill="#F6F2E9" stroke="#C9BFA6" stroke-dasharray="5 4"/>
+  <text x="720" y="116" font-family="PingFang SC, Microsoft YaHei, Segoe UI, sans-serif" font-size="11" font-weight="600" letter-spacing="1" fill="#C9BFA6">04</text>
+  <text x="720" y="152" font-family="Noto Serif SC, Source Han Serif SC, Songti SC, SimSun, serif" font-size="17" font-weight="700" fill="#7C7361">商家</text>
+  <text x="720" y="178" font-family="PingFang SC, Microsoft YaHei, Segoe UI, sans-serif" font-size="11.5" fill="#7C7361">地址模糊到一个镇</text>
+  <text x="720" y="194" font-family="PingFang SC, Microsoft YaHei, Segoe UI, sans-serif" font-size="11.5" fill="#7C7361">寄件电话"可以是任何人"</text>
+
+  <!-- 箭头：前三段连续，第三段断开 -->
+  <g stroke="#C9BFA6" stroke-width="1.4" fill="none">
+    <path d="M256 146 L282 146"/>
+    <path d="M448 146 L474 146"/>
+    <path d="M640 146 L654 146"/>
+    <path d="M682 146 L698 146"/>
+  </g>
+  <g fill="#C9BFA6">
+    <polygon points="282,146 274,141 274,151"/>
+    <polygon points="474,146 466,141 466,151"/>
+  </g>
+  <path d="M662 142 L672 152 M672 142 L662 152" stroke="#C8922E" stroke-width="1.6"/>
+
+  <!-- 底部说明 -->
+  <rect x="96" y="248" width="1.6" height="72" fill="#E0A93C"/>
+  <text x="116" y="262" font-family="PingFang SC, Microsoft YaHei, Segoe UI, sans-serif" font-size="13" fill="#241E14">家属手里能拿到的东西：107 个单号、4 万多元流水、一个永远打不通的寄件电话。</text>
+  <text x="116" y="292" font-family="PingFang SC, Microsoft YaHei, Segoe UI, sans-serif" font-size="13" fill="#7C7361">货和钱都到达了终点，只有"谁在卖"这件事停在第三格。</text>
+  <text x="116" y="322" font-family="PingFang SC, Microsoft YaHei, Segoe UI, sans-serif" font-size="13" fill="#7C7361">实名收寄与异常上报本是制度兜底，"最好做一个不知情方"却把它变成了一线可选的动作。</text>
+
+  <text x="864" y="360" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, Segoe UI, sans-serif" font-size="10" font-weight="600" letter-spacing="2" fill="#C9BFA6">GOAT MILK · 2026</text>
+</svg>
