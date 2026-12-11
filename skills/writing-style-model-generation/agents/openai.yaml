@@ -1,0 +1,4 @@
+interface:
+  display_name: "Writing Style: Model Generation"
+  short_description: "Mandatory restrained reportage voice for every article"
+  default_prompt: "Use $writing-style-model-generation before writing any article for this blog. Apply the voice distilled from 蒋一凡《模型一代》: open with assertion → question → methodology → my position being overturned; one concrete scene per chapter with spoken-phrase headings; numbered facts over adjectives; uncensored direct quotes; no moralizing; a main metaphor that gets recalled later; close on a private detail instead of a conclusion. Then run the pre-submit checklist, and use $blog-article-publishing for the repo publishing mechanics."
