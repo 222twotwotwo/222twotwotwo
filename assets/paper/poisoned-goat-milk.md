@@ -3,7 +3,7 @@ title: 毒羊奶
 date: 2026-12-11
 category: 社会观察
 tags: 保健品, 羊奶, 老年人, 会销, 货到付款
-summary: 外公家订过的那种羊奶，现在一罐卖四五千。从一家摆着羊模型的店，到一百零七个货到付款的包裹，串起来的是同一门生意。
+summary:
 cover: ../images/logos/goat-milk-cover.svg
 ---
 

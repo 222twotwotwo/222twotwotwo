@@ -144,7 +144,8 @@ const posts = files.map((file) => {
     tags: Array.isArray(meta.tags) ? meta.tags : [],
     readTime: meta.readTime || `${readingTime} 分钟阅读`,
     readingTime,
-    excerpt: makeExcerpt(parsed.body, meta.summary),
+    // 显式写成空 `summary:` 表示这篇文章不要摘要，此时也不要退回正文首段
+    excerpt: Object.prototype.hasOwnProperty.call(meta, "summary") ? meta.summary || "" : makeExcerpt(parsed.body),
     cover: meta.cover || "",
     contentType: "post",
     hidden: false,

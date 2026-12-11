@@ -99,7 +99,10 @@ import { renderMarkdown } from "./markdown.mjs";
       category: meta.category || "笔记",
       tags,
       readTime: meta.readTime || estimateReadTime(parsed.body),
-      summary: meta.summary || parsed.body.split(/\n\n/)[0].replace(/[#>*`-]/g, "").trim(),
+      // 显式写空的 `summary:` 表示不要摘要，此时不退回正文首段
+      summary: Object.prototype.hasOwnProperty.call(meta, "summary")
+        ? meta.summary
+        : parsed.body.split(/\n\n/)[0].replace(/[#>*`-]/g, "").trim(),
       cover: meta.cover ? resolveAssetPath(meta.cover, sourcePath) : "",
       markdown: parsed.body
     };
@@ -162,7 +165,9 @@ import { renderMarkdown } from "./markdown.mjs";
       category: record.category || post.category,
       tags: Array.isArray(record.tags) ? record.tags : post.tags,
       readTime: record.readTime || (record.readingTime ? `${record.readingTime} 分钟阅读` : post.readTime),
-      summary: record.summary || record.description || record.excerpt || post.summary,
+      summary: typeof record.summary === "string"
+        ? record.summary
+        : record.description || record.excerpt || post.summary,
       cover: record.cover ? resolveAssetPath(record.cover, sourcePath) : post.cover
     };
   }
@@ -279,7 +284,7 @@ import { renderMarkdown } from "./markdown.mjs";
         <a class="post-hitbox" href="${postHref(post.slug)}" aria-label="阅读《${escapeHtml(post.title)}》"></a>
         <div class="post-card-main">
           <h3><a href="${postHref(post.slug)}">${escapeHtml(post.title)}</a></h3>
-          <p class="post-summary">${escapeHtml(post.summary)}</p>
+          ${post.summary ? `<p class="post-summary">${escapeHtml(post.summary)}</p>` : ""}
           <div class="post-stats">
             <span>${ICONS.lines}${wordCount} 字</span>
             <span>${ICONS.clock}${escapeHtml(post.readTime)}</span>
@@ -341,7 +346,7 @@ import { renderMarkdown } from "./markdown.mjs";
             <span>${escapeHtml(post.readTime)}</span>
           </div>
           <h1>${escapeHtml(post.title)}</h1>
-          <p class="post-lead">${escapeHtml(post.summary)}</p>
+          ${post.summary ? `<p class="post-lead">${escapeHtml(post.summary)}</p>` : ""}
           <div class="post-tags">
             ${post.tags.map((tag) => `<span>${escapeHtml(tag)}</span>`).join("")}
           </div>
