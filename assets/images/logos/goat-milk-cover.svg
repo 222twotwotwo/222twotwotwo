@@ -1,40 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="毒羊奶：一罐四五千的羊奶粉，罐子里装着一只羊">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="毒羊奶：一罐四五千的羊奶粉">
   <rect width="960" height="540" fill="#F6F2E9"/>
 
   <!-- 深色反转区 -->
   <rect x="620" y="0" width="340" height="540" fill="#241E14"/>
 
-  <!-- 罐：躯干 -->
-  <g stroke="#F6F2E9" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.92">
-    <rect x="738" y="208" width="124" height="196"/>
-    <ellipse cx="800" cy="404" rx="62" ry="11"/>
-    <rect x="736" y="196" width="128" height="12"/>
-    <ellipse cx="800" cy="196" rx="62" ry="11"/>
-    <polyline points="772,404 772,460 764,470"/>
-    <polyline points="830,406 830,462 838,470"/>
-    <polyline points="784,406 784,458 778,467" opacity="0.45"/>
-    <polyline points="842,406 842,458 848,467" opacity="0.45"/>
+  <g transform="translate(0 -35)">
+    <!-- 罐：躯干 -->
+    <g stroke="#F6F2E9" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.92">
+      <rect x="738" y="208" width="124" height="196"/>
+      <ellipse cx="800" cy="404" rx="62" ry="11"/>
+      <rect x="736" y="196" width="128" height="12"/>
+      <ellipse cx="800" cy="196" rx="62" ry="11"/>
+      <polyline points="772,404 772,460 764,470"/>
+      <polyline points="830,406 830,462 838,470"/>
+      <polyline points="784,406 784,458 778,467" opacity="0.45"/>
+      <polyline points="842,406 842,458 848,467" opacity="0.45"/>
+    </g>
+
+    <!-- 罐身标签 -->
+    <rect x="748" y="262" width="104" height="66" fill="none" stroke="#E0A93C" stroke-width="1.2"/>
+    <text x="800" y="301" text-anchor="middle" font-family="Noto Serif SC, Source Han Serif SC, Songti SC, SimSun, serif" font-size="30" font-weight="700" fill="#E0A93C">肽</text>
+    <rect x="786" y="313" width="28" height="1.6" fill="#E0A93C" opacity="0.7"/>
+
+    <!-- 价格 -->
+    <text x="800" y="512" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="600" letter-spacing="2" fill="#E0A93C">¥4,980 / 罐</text>
   </g>
 
-  <!-- 罐内说明 -->
-  <text x="800" y="136" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Segoe UI, sans-serif" font-size="10" font-weight="600" letter-spacing="3" fill="rgba(246,242,233,0.55)">CONTENTS: ONE GOAT</text>
-  <rect x="780" y="152" width="40" height="1.6" fill="#E0A93C" opacity="0.8"/>
-
-  <!-- 罐身标签 -->
-  <rect x="748" y="262" width="104" height="66" fill="none" stroke="#E0A93C" stroke-width="1.2"/>
-  <text x="800" y="301" text-anchor="middle" font-family="Noto Serif SC, Source Han Serif SC, Songti SC, SimSun, serif" font-size="30" font-weight="700" fill="#E0A93C">肽</text>
-  <rect x="786" y="313" width="28" height="1.6" fill="#E0A93C" opacity="0.7"/>
-
-  <!-- 价格 -->
-  <text x="800" y="512" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Segoe UI, sans-serif" font-size="19" font-weight="600" letter-spacing="2" fill="#E0A93C">¥4,980 / 罐</text>
-  <rect x="782" y="104" width="36" height="1.6" fill="rgba(246,242,233,0.32)"/>
-
-  <!-- 左侧文案 -->
-  <rect x="64" y="150" width="44" height="3" fill="#E0A93C"/>
-  <text x="64" y="252" font-family="Noto Serif SC, Source Han Serif SC, Songti SC, SimSun, serif" font-size="76" font-weight="700" letter-spacing="2" fill="#241E14">毒羊奶</text>
-  <text x="66" y="292" font-family="PingFang SC, Microsoft YaHei, Segoe UI, sans-serif" font-size="12" font-weight="600" letter-spacing="4" fill="#7C7361">POISONED GOAT MILK</text>
-  <text x="64" y="342" font-family="PingFang SC, Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#7C7361">外公家订过的那种羊奶，现在一罐四五千</text>
-  <text x="64" y="370" font-family="PingFang SC, Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#7C7361">一只羊模型，一百零七个到付件</text>
-
-  <text x="66" y="470" font-family="PingFang SC, Microsoft YaHei, Segoe UI, sans-serif" font-size="11" font-weight="600" letter-spacing="3" fill="#C9BFA6">2026 · 12</text>
+  <!-- 标题 -->
+  <rect x="64" y="212" width="44" height="3" fill="#E0A93C"/>
+  <text x="62" y="320" font-family="Noto Serif SC, Source Han Serif SC, Songti SC, SimSun, serif" font-size="100" font-weight="700" letter-spacing="2" fill="#241E14">毒羊奶</text>
 </svg>
